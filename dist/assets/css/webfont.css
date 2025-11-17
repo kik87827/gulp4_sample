@@ -1,0 +1,155 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 900;
+    font-display: swap;
+    src: local('Pretendard Black'), url('../fonts/Pretendard-Black.woff2') format('woff2'), url('../fonts/Pretendard-Black.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 800;
+    font-display: swap;
+    src: local('Pretendard ExtraBold'), url('../fonts/Pretendard-ExtraBold.woff2') format('woff2'), url('../fonts/Pretendard-ExtraBold.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 700;
+    font-display: swap;
+    src: local('Pretendard Bold'), url('../fonts/Pretendard-Bold.woff2') format('woff2'), url('../fonts/Pretendard-Bold.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 600;
+    font-display: swap;
+    src: local('Pretendard SemiBold'), url('../fonts/Pretendard-SemiBold.woff2') format('woff2'), url('../fonts/Pretendard-SemiBold.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 500;
+    font-display: swap;
+    src: local('Pretendard Medium'), url('../fonts/Pretendard-Medium.woff2') format('woff2'), url('../fonts/Pretendard-Medium.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 400;
+    font-display: swap;
+    src: local('Pretendard Regular'), url('../fonts/Pretendard-Regular.woff2') format('woff2'), url('../fonts/Pretendard-Regular.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 300;
+    font-display: swap;
+    src: local('Pretendard Light'), url('../fonts/Pretendard-Light.woff2') format('woff2'), url('../fonts/Pretendard-Light.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 200;
+    font-display: swap;
+    src: local('Pretendard ExtraLight'), url('../fonts/Pretendard-ExtraLight.woff2') format('woff2'), url('../fonts/Pretendard-ExtraLight.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 100;
+    font-display: swap;
+    src: local('Pretendard Thin'), url('../fonts/Pretendard-Thin.woff2') format('woff2'), url('../fonts/Pretendard-Thin.woff') format('woff');
+}
+
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    src: url('../fonts/NotoSans-Bold.eot');
+    src: url('../fonts/NotoSans-Bold.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/NotoSans-Bold.woff2') format('woff2'),
+         url('../fonts/NotoSans-Bold.woff') format('woff'),
+         url('../fonts/NotoSans-Bold.ttf') format('truetype'),
+         url('../fonts/NotoSans-Bold.svg#NotoSans-Bold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    src: url('../fonts/NotoSans-Regular.eot');
+    src: url('../fonts/NotoSans-Regular.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/NotoSans-Regular.woff2') format('woff2'),
+         url('../fonts/NotoSans-Regular.woff') format('woff'),
+         url('../fonts/NotoSans-Regular.ttf') format('truetype'),
+         url('../fonts/NotoSans-Regular.svg#NotoSans-Regular') format('svg');
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    src: url('../fonts/NotoSans-Thin.eot');
+    src: url('../fonts/NotoSans-Thin.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/NotoSans-Thin.woff2') format('woff2'),
+         url('../fonts/NotoSans-Thin.woff') format('woff'),
+         url('../fonts/NotoSans-Thin.ttf') format('truetype'),
+         url('../fonts/NotoSans-Thin.svg#NotoSans-Thin') format('svg');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    src: url('../fonts/NotoSans-Black.eot');
+    src: url('../fonts/NotoSans-Black.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/NotoSans-Black.woff2') format('woff2'),
+         url('../fonts/NotoSans-Black.woff') format('woff'),
+         url('../fonts/NotoSans-Black.ttf') format('truetype'),
+         url('../fonts/NotoSans-Black.svg#NotoSans-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    src: url('../fonts/NotoSans-Light.eot');
+    src: url('../fonts/NotoSans-Light.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/NotoSans-Light.woff2') format('woff2'),
+         url('../fonts/NotoSans-Light.woff') format('woff'),
+         url('../fonts/NotoSans-Light.ttf') format('truetype'),
+         url('../fonts/NotoSans-Light.svg#NotoSans-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    src: url('../fonts/NotoSans-DemiLight.eot');
+    src: url('../fonts/NotoSans-DemiLight.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/NotoSans-DemiLight.woff2') format('woff2'),
+         url('../fonts/NotoSans-DemiLight.woff') format('woff'),
+         url('../fonts/NotoSans-DemiLight.ttf') format('truetype'),
+         url('../fonts/NotoSans-DemiLight.svg#NotoSans-Light') format('svg');
+    font-weight: 350;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    src: url('../fonts/NotoSans-Medium.eot');
+    src: url('../fonts/NotoSans-Medium.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/NotoSans-Medium.woff2') format('woff2'),
+         url('../fonts/NotoSans-Medium.woff') format('woff'),
+         url('../fonts/NotoSans-Medium.ttf') format('truetype'),
+         url('../fonts/NotoSans-Medium.svg#NotoSans-Light') format('svg');
+    font-weight: 500;
+    font-style: normal;
+
+}
